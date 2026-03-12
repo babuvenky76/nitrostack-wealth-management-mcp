@@ -1,0 +1,25 @@
+# MongoDB for Wealth Management MCP (local development)
+# Usage: docker compose up -d
+# Connects at mongodb://127.0.0.1:27018/mcp_wealth (set MONGODB_URI in .env)
+
+services:
+  mongodb:
+    image: mongo:7
+    container_name: mongo-wealth-mcp
+    ports:
+      - "27018:27017"
+    volumes:
+      - mongo_wealth_data:/data/db
+    restart: unless-stopped
+    ulimits:
+      nofile:
+        soft: 64000
+        hard: 64000
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  mongo_wealth_data:

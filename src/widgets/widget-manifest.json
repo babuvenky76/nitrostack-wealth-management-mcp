@@ -1,0 +1,9 @@
+{
+  "widgets": [
+    {
+      "route": "portfolio-health",
+      "name": "Portfolio Health",
+      "description": "Asset allocation drift and health score visualization"
+    }
+  ]
+}
