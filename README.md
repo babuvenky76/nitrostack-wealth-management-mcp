@@ -1,6 +1,6 @@
 # Wealth Management MCP
 
-A standalone Model Context Protocol (MCP) server for **wealth management**: portfolio health analysis, rebalance simulation, and trade execution. Built with [NitroStack](https://www.nitrostack.com/) so you can run this module independently or integrate it into larger AI-assisted workflows.
+A standalone Model Context Protocol (MCP) server for **wealth management**: portfolio health analysis, rebalance simulation, and trade execution. Built with [NitroStack](https://nitrostack.ai) so you can run this module independently or integrate it into larger AI-assisted workflows.
 
 ---
 
@@ -252,4 +252,4 @@ Contributions are welcome. Please open an issue to discuss larger changes, and e
 
 This module provides a production-style wealth management MCP server with clear separation of analysis, simulation, and execution. You can run it standalone, deploy it next to your existing stack, or use it as a reference for building other NitroStack-based MCP servers.
 
-For more on NitroStack: [nitrostack.com](https://www.nitrostack.com/) | [Docs](https://docs.nitrostack.ai).
+For more on NitroStack: [nitrostack.ai](https://nitrostack.ai) | [Docs](https://docs.nitrostack.ai).
